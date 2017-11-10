@@ -1,1 +1,1 @@
-(C) Manuel Bernal Llinares
+Manuel Bernal Llinares.
